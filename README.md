@@ -18,6 +18,19 @@ Before moving into software, I was a teacher. I still love mentoring, and I enjo
 - 🧑‍🏫 Mentoring learners on the Platform Academy AWS Hackathon cohort and helping run the Azure 2026 cohort.
 - ✍️ Writing tutorials and micro-learnings, including a guide to creating custom agents on GitHub Copilot.
 
+## 2026 at a glance 📈
+
+> Most of my work this year lives in private, internal repositories and issue trackers, so it does not show on the public GitHub contribution graph. This is a summary of what I have delivered.
+
+- ✅ **99 work items owned, 81 resolved** across three team boards since January 2026, plus planning and tracking for the wider enablement workstream (26 epics, 81 stories).
+- 🎮 **Shipped three gamified learning products:** an onboarding game for a data platform and an AI-for-DevOps game (both delivered), and an **Agentic AI game deployed to production**. Each covered research, design, development, stress testing, UAT, deployment and user-feedback fixes. The Agentic AI game also included a playtest and survey.
+- 📊 **Built a learner-progress tracker dashboard** for platform academy programmes, and iterated on user feedback.
+- 🧩 **Created a reusable challenge template** with a Copilot agent setup, introduction videos and step-by-step onboarding guides (local dev setup, learning to code an app, deploying an app).
+- 🧠 **Building AI learning tools** (in progress): a personalised learning concierge, a guided course generator with slide and audio export, and trusted-source guardrails.
+- ☁️ **Cloud training environments:** set up and cleaned up cloud rooms for the hackathon, mentored participants, tested use cases and resolved security findings on training instances.
+- 🗓️ **Agile Master for tech enablement:** quarterly roadmaps, KPI reviews, kick-offs, game days and hackathons.
+- 🤖 **Automation:** custom GitHub Copilot agents that keep the weekly AI events calendar up to date.
+
 ## Tech stack
 
 **Languages & front end**  
