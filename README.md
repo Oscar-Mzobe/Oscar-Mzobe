@@ -29,6 +29,7 @@ Before moving into software, I was a teacher. I still love mentoring, and I enjo
 - 🧠 **Building AI learning tools** (in progress): a personalised learning concierge, a guided course generator with slide and audio export, and trusted-source guardrails.
 - ☁️ **Cloud training environments:** set up and cleaned up cloud rooms for the hackathon, mentored participants, tested use cases and resolved security findings on training instances.
 - 🗓️ **Agile Master for tech enablement:** quarterly roadmaps, KPI reviews, kick-offs, game days and hackathons.
+- 🤝 **Platform academy operations:** supported bi-weekly stakeholder syncs on curriculum, licences, classroom training and hackathon planning.
 - 🤖 **Automation:** custom GitHub Copilot agents that keep the weekly AI events calendar up to date.
 
 ## Tech stack
@@ -62,6 +63,8 @@ Before moving into software, I was a teacher. I still love mentoring, and I enjo
 - 🏇 **Horse racing prediction analysis:** ML models that predict race outcomes, with exploratory analysis in Plotly.
 - 🎌 **Fusion-X anime recommender system:** collaborative filtering, an interactive Streamlit app and MLOps tracking with MLflow.
 - 🤖 **Agentic AI and custom agents:** multi-agent workflows built with GitHub Copilot custom agents and subagents.
+- 📘 **Guide to calling a managed data-platform API:** a step-by-step walkthrough covering use-case setup, machine-to-machine OAuth client credentials, access environments, data-steward approval, bearer-token handling and a first authenticated API call, with a checklist and common pitfalls.
+- 📝 **Tutorial: creating a custom agent on GitHub Copilot:** a language- and repository-agnostic guide to agent files, frontmatter, minimal tool lists and guardrails, with a worked example that works in VS Code, Copilot CLI and the Copilot app.
 
 ## Currently learning
 
