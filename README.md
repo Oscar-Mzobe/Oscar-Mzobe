@@ -18,13 +18,24 @@ I turn complex problems into scalable, data-driven solutions. I combine **full-s
 
 Before moving into software I was a teacher. I still love mentoring, and I enjoy explaining technology in a way people can use straight away.
 
-## 📈 My first year at BMW Group in numbers
+## 📈 2026 at a glance
 
 | 🗂️ **99** | ✅ **81** | 📋 **11** | 🎮 **3** | 🧑‍🏫 **1** |
 | :---: | :---: | :---: | :---: | :---: |
 | work items owned | resolved | team boards | learning games shipped | hackathon cohort mentored |
 
-> Most of my work lives in private, internal repositories and issue trackers, so it does not appear on the public GitHub contribution graph. This page is the full picture. Internal system names, links and people are left out on purpose.
+> Most of my work lives in private, internal repositories and issue trackers, so it does not appear on the public GitHub contribution graph. This is a summary of what I have delivered since January 2026. Internal system names, links and people are left out on purpose.
+
+- ✅ **Active on 11 team boards across three projects** (gamification, platform academy and tech office): 147 work items worked on or coordinated, **99 owned by me and 81 of those resolved**, including 26 epics and 81 stories.
+- 🎮 **Gamified learning products:** an onboarding game for a data platform and an AI-for-DevOps game (both delivered), and an **Agentic AI game deployed to production**. Each covered research, design, development, stress testing, UAT, deployment and user-feedback fixes, and the Agentic AI game included a playtest and survey.
+- 📊 **Learner-progress tracker dashboard** for platform academy programmes, improved through user feedback.
+- 🧩 **Reusable challenge template** with a Copilot agent setup, introduction videos and step-by-step onboarding guides (local dev setup, learning to code an app, deploying an app).
+- ☁️ **Cloud training environments:** set up and cleaned up cloud rooms for the hackathon, mentored participants, tested use cases and resolved security findings on training instances.
+- 🗓️ **Agile Master for tech enablement:** quarterly roadmaps, KPI reviews, kick-offs, game days and hackathons.
+- 🤝 **Platform academy operations:** supported bi-weekly stakeholder syncs on curriculum, licences, classroom training and hackathon planning.
+- 🧑‍🏫 **Mentor** for the Platform Academy AWS Hackathon cohort, and helped set up the Azure 2026 cohort.
+- 🧠 **AI learning tools** (in progress): a personalised learning concierge, a guided course generator with slide and audio export, and trusted-source guardrails.
+- 🤖 **Automation:** custom GitHub Copilot agents that keep the weekly AI events calendar up to date.
 
 ## 🗺️ My journey at BMW Group
 
@@ -51,10 +62,25 @@ Before moving into software I was a teacher. I still love mentoring, and I enjoy
 - 📊 **Platform academy tooling:** the learner-progress tracker dashboard and a reusable challenge template.
 - 📝 **Author of learning content:** a custom-agent tutorial, a managed data-platform API guide and the Custom Agent Builder micro-learning.
 
+## 🏫 Platform academy programme
+
+- 🚀 Planned and tracked the programme calendar: kick-off with a central information page, curriculum upload, the second AWS and Azure intakes, Game Day (18 June) and the hackathon (22–28 June), with a target of 80% completion.
+- 🧪 Hackathon delivery: tested and validated the use case before the event, set up cloud rooms for participants, mentored and guided students, then cleaned up and tore down the environments.
+- 🔐 Resolved critical security findings on training instances and planned Terraform-based clean-up of cloud rooms.
+- 📋 Azure Cohort 2026: set up the sign-up page, one page per learning stream (CloudOps, DevOps, full-stack development, solutions architect) and individual learner pages for curriculum progress and proof of completion.
+- 🔭 Explored additional academy offerings for next year, such as SAP.
+
+## 🎓 University collaboration and research enablement
+
+- 🤝 Tracked the collaboration with two universities through four quarterly epics: student intake, research impact, and capstone, honours and masters projects.
+- 📄 Tracked research article output for all four quarters, including colloquium week (2–6 June 2026), conference participation and the owners and topics for each paper.
+- 📈 Reviewed KPIs to measure impact instead of activity, improved the visibility of initiatives in the enablement stream and kept published pages compliant.
+
 ## 🔨 What I am building now
 
-- 🧠 **AI learning concierge:** infrastructure as code with the **AWS CDK (TypeScript)** using Aurora Serverless v2, OpenSearch Serverless, S3 and a Lambda-based agent. The data layer and connectivity checks are done, and the agent code is scaffolded and not yet deployed.
-- 📝 **Guided course generator** with slide and audio export, and **trusted-source guardrails** for the coach.
+- 🧠 **AI learning concierge:** infrastructure as code with the **AWS CDK (TypeScript)** for a personalised learning assistant, using Aurora Serverless v2, OpenSearch Serverless, S3 and a Lambda-based agent. The data layer and connectivity checks are done, and the agent code is scaffolded and not yet deployed.
+- 📝 **Guided course generator** with slide and audio export, plus **trusted-source guardrails** for the coach.
+- 🤖 **Custom GitHub Copilot agents:** three agents work together to keep the weekly AI events calendar up to date. One reads the source calendar and updates Confluence, one adds new Tech Bytes recordings, and one opens a pull request that syncs the internal community website. Browser automation uses Playwright.
 - 🧩 **More games and learning experiences** in the backlog: an agile tool-chain game, an app-platform game, mini-hack gamification and a console that onboards people onto several BMW platforms.
 
 ## 🛠️ Tech stack
@@ -73,7 +99,22 @@ Before moving into software I was a teacher. I still love mentoring, and I enjoy
 
 **AWS services:** IAM · Lambda · ECS · Fargate · ECR · Step Functions · EventBridge · API Gateway · DynamoDB · CloudFormation · CodeDeploy · EC2 · Aurora Serverless · OpenSearch Serverless · S3 · QuickSight
 
-**Also:** agentic AI · custom Copilot agents and subagents · MCP servers · machine learning, deep learning and NLP · recommender systems · H3 geospatial analysis · data visualisation (Matplotlib, Seaborn) · Agile and Scrum · mentoring and training
+### 🧰 Skills in depth
+
+| Domain | Technologies |
+| --- | --- |
+| Programming & scripting | Python, SQL, TypeScript, React |
+| Cloud platforms | AWS (IAM, ECS, Fargate, Lambda, Step Functions, EventBridge, API Gateway, CodeDeploy, EC2, ECR, DynamoDB, CloudFormation), Microsoft Azure, Google Cloud |
+| Serverless & containers | AWS Lambda, Amazon ECS, AWS Fargate, Amazon ECR, event-driven architectures, serverless application deployment |
+| Machine learning & AI | TensorFlow, Scikit-learn, Keras, deep learning, NLP, predictive modelling, recommender systems (collaborative and content-based filtering), agentic AI, Random Forest, XGBoost |
+| MLOps & deployment | MLflow, Streamlit, model deployment and monitoring |
+| Geospatial analysis | H3 spatial indexing, geospatial data processing |
+| Data visualisation & BI | Amazon QuickSight, Power BI, Plotly, Matplotlib, Seaborn |
+| Databases | MySQL, PostgreSQL, Amazon DynamoDB, Aurora Serverless, OpenSearch Serverless |
+| Front-end development | React, TypeScript, Figma (UI/UX design), BMW internal app platform |
+| DevOps & tools | Git, GitHub Enterprise, GitHub Copilot custom agents and subagents, Playwright browser automation, pull-request workflows, VS Code, IntelliJ, Jira, Confluence, infrastructure as code, MCP servers |
+| Collaboration & events | Microsoft Teams, Viva Engage, Figma |
+| Specialisations | Gamified learning applications, full-stack development, cloud security, data engineering and preprocessing |
 
 ## 💼 Experience
 
@@ -91,13 +132,13 @@ Before moving into software I was a teacher. I still love mentoring, and I enjoy
 - 🎌 **Fusion-X anime recommender system:** collaborative filtering, an interactive Streamlit app and MLOps tracking with MLflow.
 - 📘 **Guide to calling a managed data-platform API:** a step-by-step walkthrough covering use-case setup, machine-to-machine OAuth client credentials, access environments, data-steward approval, bearer-token handling and a first authenticated API call, with a checklist and common pitfalls.
 - 📝 **Tutorial: creating a custom agent on GitHub Copilot:** a language- and repository-agnostic guide to agent files, frontmatter, minimal tool lists and guardrails, with a worked example for VS Code, Copilot CLI and the Copilot app.
-- 🎓 **Custom Agent Builder micro-learning:** co-created with two colleagues. Learners build and validate a Daily Planner agent that reads their Jira board and plans their week.
+- 🎓 **Custom Agent Builder micro-learning:** co-created a six-activity learning challenge where colleagues build and validate a Daily Planner custom agent that reads their Jira board and plans their week.
 
 ## 📚 Learning and development
 
 - ✅ **AWS full-stack curriculum (Platform Academy, 2026)** on AWS Skills Builder: IAM deep dive, Developing on AWS (24-hour classroom), containers (ECS, ECR, Fargate), event-driven architectures (EventBridge, Step Functions), serverless (Lambda, API Gateway), CI/CD with CodeDeploy, and BMW-specific infrastructure as code and cloud security.
 - 🎯 Preparing for the **AWS Certified Developer – Associate (DVA-C02)** exam
-- 🔭 Next: LLMs and RAG, agentic AI frameworks (LangChain, LangGraph, CrewAI, AutoGen), and MLOps on AWS (SageMaker, model serving, drift detection)
+- 🔭 Next: LLMs and RAG, agentic AI frameworks (LangChain, LangGraph, CrewAI, AutoGen), and MLOps and AI infrastructure on AWS (SageMaker, model serving, drift detection)
 
 ## 🎓 Education & certifications
 
