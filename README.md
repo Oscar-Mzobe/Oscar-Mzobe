@@ -22,7 +22,7 @@ Before moving into software, I was a teacher. I still love mentoring, and I enjo
 
 > Most of my work this year lives in private, internal repositories and issue trackers, so it does not show on the public GitHub contribution graph. This is a summary of what I have delivered.
 
-- ✅ **99 work items owned, 81 resolved** across three team boards since January 2026, plus planning and tracking for the wider enablement workstream (26 epics, 81 stories).
+- ✅ **Active on 11 team boards across three projects** (gamification, platform academy and tech office) since January 2026: 147 work items worked on or coordinated, **99 owned by me and 81 of those resolved**, including 26 epics and 81 stories.
 - 🎮 **Shipped three gamified learning products:** an onboarding game for a data platform and an AI-for-DevOps game (both delivered), and an **Agentic AI game deployed to production**. Each covered research, design, development, stress testing, UAT, deployment and user-feedback fixes. The Agentic AI game also included a playtest and survey.
 - 📊 **Built a learner-progress tracker dashboard** for platform academy programmes, and iterated on user feedback.
 - 🧩 **Created a reusable challenge template** with a Copilot agent setup, introduction videos and step-by-step onboarding guides (local dev setup, learning to code an app, deploying an app).
