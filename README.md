@@ -18,9 +18,9 @@ Hi, I'm Oscar, a passionate **Full Stack Developer and Data Scientist** dedicate
 
 Before joining BMW Group, I built my data science foundation through an internship at **Sand Technologies**, optimising electric vehicle charging station placement with geospatial analysis and machine learning, and through several personal projects spanning **predictive modelling, recommender systems, NLP chatbots and Streamlit web app deployment**.
 
-I combine full-stack development (React, TypeScript, AWS) with machine learning, data engineering and geospatial analysis, and I am growing into an **AI Engineer** role focused on agentic AI.
+I combine full-stack development (React, TypeScript, AWS) with machine learning, data engineering and geospatial analysis, and I am growing into an **AI Engineer** role focused on agentic AI. At BMW Group I build gamified learning applications and custom GitHub Copilot agents.
 
-Fluent in **English and IsiZulu**, I enjoy mentoring others and exploring the intersection of education and technology, inspired by my background in teaching and my commitment to continuous learning.
+I am a **former educator** who taught Computer Application Technology, founded a coding club and ran training workshops for teachers. Fluent in **English and IsiZulu**, I enjoy mentoring others and exploring the intersection of education and technology, inspired by my teaching background and my commitment to continuous learning.
 
 ## 🧭 Where I am heading
 
@@ -113,7 +113,7 @@ I took over administration and facilitation of the weekly **Tech Bytes** session
 - **Metrics and feedback:** tracking session value and engagement.
 
 ### 7. 🧑‍🏫 Mentor, AWS Platform Academy Hackathon 2026
-I mentored students through the hackathon. That included testing and validating the use case before the event, setting up AWS cloud rooms for participants, guiding students through their implementation, and cleaning up and tearing down the cloud rooms afterwards.
+I am a mentor for the Platform Academy AWS Hackathon cohort. That included testing and validating the use case before the event, setting up AWS cloud rooms for participants, guiding students through their implementation, and cleaning up and tearing down the cloud rooms afterwards.
 
 ### 8. ☁️ Azure Cohort 2026: ramp-up set-up and learner tracking
 I set up the Azure 2026 ramp-up pages and still maintain learner progress:
@@ -164,13 +164,13 @@ A ZA Hub micro-learning experience that teaches technical colleagues to create t
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 
 **Cloud & DevOps**  
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/AWS%20CDK-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS CDK" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" /> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/AWS%20CDK-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS CDK" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" /> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
 
 **Data, ML & AI**  
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" /> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" /> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 
 **Databases**  
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" />
 
 ### 🧰 Skills in depth
 
@@ -178,37 +178,58 @@ A ZA Hub micro-learning experience that teaches technical colleagues to create t
 | --- | --- |
 | Programming & scripting | Python, SQL, TypeScript, React |
 | Cloud platforms | AWS (IAM, ECS, Fargate, Lambda, Step Functions, EventBridge, API Gateway, CodeDeploy, EC2, ECR, DynamoDB, CloudFormation), Microsoft Azure, Google Cloud |
-| Serverless & containers | AWS Lambda, Amazon ECS, AWS Fargate, Amazon ECR, event-driven architectures, serverless application deployment |
-| Machine learning & AI | TensorFlow, Scikit-learn, Keras, deep learning, NLP, predictive modelling, recommender systems (collaborative and content-based filtering), agentic AI, Random Forest, XGBoost |
+| Serverless & containers | AWS Lambda, Amazon ECS, AWS Fargate, Amazon ECR, event-driven architectures, serverless application deployment, Docker |
+| Machine learning & AI | TensorFlow, Scikit-learn, Keras, deep learning, unsupervised learning, NLP, predictive modelling, recommender systems (collaborative and content-based filtering), agentic AI, Random Forest, XGBoost |
 | MLOps & deployment | MLflow, Streamlit, model deployment and monitoring |
+| Data engineering & processing | Pandas, NumPy, SQL, BigQuery, data wrangling, feature engineering, exploratory data analysis |
+| Data modelling & analysis | Data modelling, time series forecasting, predictive analytics |
 | Geospatial analysis | H3 spatial indexing, geospatial data processing |
 | Data visualisation & BI | Amazon QuickSight, Power BI, Plotly, Matplotlib, Seaborn |
-| Databases | MySQL, PostgreSQL, Amazon DynamoDB, Aurora Serverless, OpenSearch Serverless |
+| Databases | MySQL, PostgreSQL, Amazon DynamoDB, BigQuery, Aurora Serverless, OpenSearch Serverless |
 | Front-end development | React, TypeScript, Figma (UI/UX design), BMW internal app platform |
-| DevOps & tools | Git, GitHub Enterprise, GitHub Copilot custom agents and subagents, Playwright browser automation, pull-request workflows, VS Code, IntelliJ, Jira, Confluence, infrastructure as code, MCP servers |
+| DevOps & tools | Git, GitHub Enterprise, GitHub Copilot custom agents and subagents, Playwright browser automation, pull-request workflows, VS Code, IntelliJ, Docker, Jira, Confluence, infrastructure as code, MCP servers |
 | Collaboration & events | Microsoft Teams, Viva Engage, Figma |
 | Specialisations | Gamified learning applications, full-stack development, cloud security, data engineering and preprocessing |
 
 ## 💼 Experience
 
-| Role | Organisation | Period |
-| --- | --- | --- |
-| Full Stack Developer / Data Engineer | BMW Group | Nov 2025 – Present |
-| Computer Application Technology Educator | Spark Midrand High | Apr 2025 – Oct 2025 |
-| Data Science Intern | Sand Technologies | Sep 2024 – Dec 2024 |
-| Educator | Gauteng Department of Education | Apr 2017 – Jan 2024 |
+### Full Stack Developer / Data Engineer · BMW Group
+📅 Nov 2025 – Present · Johannesburg
+- Gamified learning applications, custom GitHub Copilot agents and AI learning tools, plus agile, mentoring and community work. See "BMW Group roles and responsibilities" above for the detail.
+
+### Data Science Intern · Sand Technologies
+📅 Sep 2024 – Dec 2024
+- Conducted geospatial analysis for **EV charging station placement** using H3 spatial indexing and Python.
+- Developed machine learning models that optimise charging station locations based on demand and grid capacity.
+- Built interactive Power BI dashboards for real-time decision-making.
+- Applied unsupervised learning for pattern recognition and clustering, and developed NLP models for textual analysis and automation.
+- Implemented data modelling and deep learning architectures for predictive insights.
+
+### Educator · Gauteng Department of Education
+📅 Apr 2017 – Jan 2025
+- Employed by **Spark Midrand High** as a Computer Application Technology educator.
+- Integrated data analytics and AI applications into teaching methodologies.
+- Led training workshops on digital literacy and emerging technologies.
+- Founded and coached a coding club covering Python, game development and AI projects.
+
+## 🌟 Leadership and extracurricular activities
+
+- 💻 **Founder and coach, coding club:** Python, game development and AI projects.
+- 🧑‍🏫 **Lead trainer:** workshops for teachers on AI and data science in education.
+- ♟️ **Chess club coordinator:** organised competitive and strategic gameplay.
 
 ## 🚀 Projects and guides
 
-- ⚡ **EV charging station placement:** H3 spatial indexing and machine learning to find optimal charging locations, with Power BI dashboards.
-- 🏇 **Horse racing prediction analysis:** ML models that predict race outcomes, with exploratory analysis in Plotly.
-- 🎌 **Fusion-X anime recommender system:** collaborative filtering, an interactive Streamlit app and MLOps tracking with MLflow.
+- ⚡ **EV charging station placement:** an H3-based geospatial analysis model to identify optimal charging locations, assessing transformer capacity and road accessibility, with interactive Power BI dashboards for strategic decision-making.
+- 🏇 **Horse racing prediction analysis:** ML models that predict race outcomes from race conditions, with exploratory analysis in Plotly to uncover performance trends and a predictive model for race strategy insights.
+- 🎌 **Fusion-X anime recommender system:** a personalised recommender using collaborative filtering, an interactive Streamlit app for user engagement and MLOps with MLflow to track and optimise performance.
 - 💬 **NLP chatbots:** personal projects in natural language processing and conversational interfaces.
 - 📘 **Guide to calling a managed data-platform API:** a step-by-step walkthrough covering use-case setup, machine-to-machine OAuth client credentials, access environments, data-steward approval, bearer-token handling and a first authenticated API call, with a checklist and common pitfalls.
 - 📝 **Tutorial: creating a custom agent on GitHub Copilot** and the **Custom Agent Builder micro-learning** (roles 9 and 11 above).
 
 ## 📚 Training and professional development
 
+- 🎓 **ExploreAI Academy, Data Science Certificate (Jan 2024 – Aug 2024):** gained expertise in machine learning, deep learning and data analytics. Built end-to-end data pipelines for real-world projects, developed time series forecasting models for population growth and energy needs, and specialised in data wrangling, feature engineering and exploratory data analysis. Mastered cloud computing and MLOps for scalable AI model deployment, and worked extensively with SQL, Git and Power BI.
 - ✅ **AWS full-stack development curriculum (Platform Academy, 2026)**, completed on AWS Skills Builder:
   - **Security:** deep dive with AWS IAM
   - **Developing on AWS** (classroom, 24 hours)
@@ -226,6 +247,11 @@ A ZA Hub micro-learning experience that teaches technical colleagues to create t
 - Post Graduate Certificate in Education (PGCE), University of KwaZulu-Natal (2016)
 - BSc Geological Sciences, University of KwaZulu-Natal (2015)
 - Microsoft Certified Educator (MCE) · AWS Academy Cloud Foundations · Google Certified Educator Level 1
+
+## 🌍 Languages and interests
+
+- 🗣️ **Languages:** English and IsiZulu (fluent)
+- ♟️ **Interests:** chess, mentoring, gamified learning and the intersection of education and technology
 
 ---
 
