@@ -316,13 +316,9 @@ Skills Demonstrated:
 
 Stats for my data science account, [OMMzobe](https://github.com/OMMzobe):
 
-![](https://github-readme-stats.vercel.app/api?username=OMMzobe&theme=dark&hide_border=false&include_all_commits=false&count_private=false)  
 [![](https://github-readme-streak-stats.herokuapp.com/?user=OMMzobe&theme=dark&hide_border=false)](https://git.io/streak-stats)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=OMMzobe&theme=dark&hide_border=false&layout=compact)
 
 ---
 
-## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=OMMzobe&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
