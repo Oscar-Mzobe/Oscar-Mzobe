@@ -2,7 +2,7 @@
 
 ## 📬 Contact Me
 
-- **Email:** [ommzobe@gmail.com](mailto:ommzobe@gmail.com)
+- **Email:** [Oscar.Mzobe@bmwithub.co.za](mailto:Oscar.Mzobe@bmwithub.co.za)
 - **LinkedIn:** [Msizi Mzobe](https://www.linkedin.com/in/msizi-mzobe)
 - **Location:** Johannesburg, South Africa
 - **Languages:** English and IsiZulu (fluent)
